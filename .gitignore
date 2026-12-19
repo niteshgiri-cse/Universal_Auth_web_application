@@ -1,0 +1,121 @@
+
+# ==============================
+# Java
+# ==============================
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+
+# ==============================
+# Maven
+# ==============================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# ==============================
+# Gradle
+# ==============================
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ==============================
+# IntelliJ IDEA
+# ==============================
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ==============================
+# Eclipse / STS
+# ==============================
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+
+# ==============================
+# Node.js / React
+# ==============================
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+coverage/
+.npm/
+.pnpm-store/
+*.tsbuildinfo
+
+# ==============================
+# Environment files
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# OS generated files
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.old
+*.orig
+*~
+
+# ==============================
+# Logs and runtime files
+# ==============================
+logs/
+log/
+*.pid
+*.seed
+
+# ==============================
+# Docker / Local data
+# ==============================
+docker-data/
+mongodb-data/
+postgres-data/
+redis-data/
+
+# ==============================
+# Test reports
+# ==============================
+test-output/
+surefire-reports/
+failsafe-reports/
+
+# ==============================
+# Local configuration
+# ==============================
+application-local.yml
+application-local.properties
+application-dev-local.yml
